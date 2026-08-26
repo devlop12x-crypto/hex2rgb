@@ -56,6 +56,7 @@ function App() {
           value={inputValue}
           onChange={handleChange}
           placeholder="Введите код цвета..."
+          maxLength={7}
         />
         <span className={`result${isError ? ' error' : ''}`}>{displayText}</span>
       </label>
